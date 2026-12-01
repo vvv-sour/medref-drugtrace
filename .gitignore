@@ -1,0 +1,31 @@
+# ---- 生成物：跑 run_all.py 会自动重建，不入库 ----
+data/milvus/
+data/pdf_cache/
+data/out/
+data/drugtrace/*.db
+logs/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---- 密钥：绝不入库 ----
+.env
+.env.*
+!.env.example
+*.key
+secrets.*
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- 以下内容是「原始数据」，故意提交，clone 下来就能跑 ----
+# data/instructions/*.txt   206 份 NMPA 说明书正文（公开信息）
+# data/*.pdf                3 份医保目录 PDF（公开信息）
+# data/drugtrace/*.csv      库存/调拨模拟数据（构造）

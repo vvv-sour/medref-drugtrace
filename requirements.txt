@@ -1,0 +1,12 @@
+requests>=2.31
+pymupdf>=1.24
+pymilvus[milvus-lite]==3.0.3
+milvus-lite==3.2.2
+rank-bm25>=0.2.2
+jieba>=0.42
+numpy>=1.24
+
+# 说明：
+# - 生成答案调用 DeepSeek HTTP 接口，用标准库 urllib，无需额外 SDK
+# - 不需要 torch / sentence-transformers / ollama：
+#   向量嵌入默认用 hash 实现（离线可跑），需要更好效果时切 EMBED_BACKEND=ollama
